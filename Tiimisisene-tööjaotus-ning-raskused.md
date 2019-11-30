@@ -4,4 +4,4 @@ Margus Stsjogolev tegeles lehe vormistamisega ning disainiga: CSS ning JavaScrip
 
 Kristina Uibukant tegeles materjali otsimisega, alamlehtede sisu vormistamisega, Wiki osaga, vähesel määral JavaScriptiga, esmase teksti loomisega.
 
-**Raskeks jäi HTML ning JavaScripti materjali internetist otsimine.**.**
+**Raskeks jäi HTML ning JavaScripti materjali, mis sobis just sellesse tööse, internetist otsimine ning esmase ettekujutuse loomine.**
