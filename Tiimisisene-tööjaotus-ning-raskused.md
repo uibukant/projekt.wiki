@@ -1,3 +1,7 @@
-Margus Stsjogolev tegeles lehe vormistamisega: CSS ning JavaScript, pealehe vormistamisega, disainiga.
-Kristina Uibukant tegeles materjali otsimisega, alamlehtede sisu vormistamisega, Wiki osaga, vähesel määral JavaScriptiga.
-**Raskeks jäi HTML ning JavaScripti materjali internetist otsimine. Githubi kasutuse osas tekkisid väikesed probleemid.**
+Tiimijaotus oli selge ning igaühel olid omad ülesanded, mida ta pidi teatud tähtajaks valmis saama.
+
+Margus Stsjogolev tegeles lehe vormistamisega ning disainiga: CSS ning JavaScript, pealehe loomise ning meeskonnatöö koordineerimise ning Githubi'ga seotud protseduuride täitmisega.
+
+Kristina Uibukant tegeles materjali otsimisega, alamlehtede sisu vormistamisega, Wiki osaga, vähesel määral JavaScriptiga, esmase teksti loomisega.
+
+**Raskeks jäi HTML ning JavaScripti materjali internetist otsimine.**.**
